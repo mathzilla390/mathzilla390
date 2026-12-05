@@ -5,7 +5,7 @@
 💻 Atualmente construindo minha base em programação e desenvolvimento de software.
 
 ### 🚀 Tecnologias e estudos
-- C/C++ — Lógica de programação e algoritmos
+- C/C++/c#— Lógica de programação e algoritmos
 - HTML e CSS — Desenvolvimento Web
 - Python — Em aprendizado
 - Git e GitHub — Controle de versão
