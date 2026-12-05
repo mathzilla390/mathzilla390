@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá! Eu sou Matheus Lima 👋
 
-<!--
-**mathzilla390/mathzilla390** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS) na Fatec.
 
-Here are some ideas to get you started:
+💻 Atualmente construindo minha base em programação e desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e estudos
+- C/C++ — Lógica de programação e algoritmos
+- HTML e CSS — Desenvolvimento Web
+- Python — Em aprendizado
+- Git e GitHub — Controle de versão
+
+### 🎯 Objetivos
+- Desenvolver projetos práticos.
+- Aprimorar minha lógica de programação.
+- Estudar estruturas de dados e algoritmos.
+- Aprender sobre infraestrutura, Linux e Cloud Computing.
+
+### 📚 Sobre este perfil
+Este GitHub reúne meus exercícios, projetos acadêmicos e experimentos pessoais, documentando minha evolução como estudante e desenvolvedor.
+
+---
+
+*Aprendendo, praticando e construindo um projeto de cada vez.*
