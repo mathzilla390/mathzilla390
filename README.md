@@ -1,24 +1,35 @@
-# Olá! Eu sou Matheus Lima 👋
+**# Olá! Eu sou Matheus Lima 👋
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS) na Fatec.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na Fatec Santana de Parnaíba.
 
-💻 Atualmente construindo minha base em programação e desenvolvimento de software.
+## 👨‍💻 Sobre mim
 
-### 🚀 Tecnologias e estudos
-- C/C++/c#— Lógica de programação e algoritmos
-- HTML e CSS — Desenvolvimento Web
-- Python — Em aprendizado
-- Git e GitHub — Controle de versão
+- Atualmente desenvolvendo minha base em programação.
+- Tenho interesse em Infraestrutura de TI e Cloud Computing.
+- Explorando Linux, redes e sistemas operacionais.
+- Buscando minha primeira oportunidade na área de tecnologia.
 
-### 🎯 Objetivos
-- Desenvolver projetos práticos.
+## 🚀 Tecnologias e estudos
+
+- C, C++ e C# — Lógica de programação e algoritmos.
+- Python — Em aprendizado.
+- HTML e CSS — Desenvolvimento Web.
+- Git e GitHub — Controle de versão.
+
+## 🎯 Objetivos
+
+- Construir projetos práticos.
 - Aprimorar minha lógica de programação.
-- Estudar estruturas de dados e algoritmos.
-- Aprender sobre infraestrutura, Linux e Cloud Computing.
+- Aprender administração de sistemas Linux.
+- Estudar redes de computadores.
+- Desenvolver conhecimentos em Cloud Computing.
 
-### 📚 Sobre este perfil
-Este GitHub reúne meus exercícios, projetos acadêmicos e experimentos pessoais, documentando minha evolução como estudante e desenvolvedor.
+## 📚 Sobre este GitHub
+
+Este perfil reúne meus projetos acadêmicos,
+exercícios e experimentos pessoais,
+documentando minha evolução na área de tecnologia.
 
 ---
 
-*Aprendendo, praticando e construindo um projeto de cada vez.*
+Sempre aprendendo, praticando e evoluindo!**
