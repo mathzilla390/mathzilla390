@@ -1,4 +1,4 @@
-**# Olá! Eu sou Matheus Lima 👋
+# Olá! Eu sou Matheus Lima 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas na Fatec Santana de Parnaíba.
 
@@ -32,4 +32,4 @@ documentando minha evolução na área de tecnologia.
 
 ---
 
-Sempre aprendendo, praticando e evoluindo!**
+Sempre aprendendo, praticando e evoluindo!
